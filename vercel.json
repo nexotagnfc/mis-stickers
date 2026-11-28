@@ -2,7 +2,7 @@
   "redirects": [
     { "source": "/", "destination": "https://google.com" },
     { "source": "/pila01", "destination": "https://search.google.com/local/writereview?placeid=ChIJc896SGpF6oYRtBoQ4ViQPGI" },
-    { "source": "/pila02", "destination": "https://maps.google.com" },
+    { "source": "/pila02", "destination": "https://search.google.com/local/writereview?placeid=ChIJgSbfUwBF6oYRF8zyH9gmaV4" },
     { "source": "/pila03", "destination": "https://maps.google.com" },
     { "source": "/pila04", "destination": "https://maps.google.com" },
     { "source": "/pila05", "destination": "https://maps.google.com" },
